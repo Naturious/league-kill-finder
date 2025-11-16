@@ -1,0 +1,14 @@
+# Ignore large media assets
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.mp3
+*.wav
+*.flac
+
+# Common image files
+*.png
+*.jpg
+*.jpeg
+*.gif
